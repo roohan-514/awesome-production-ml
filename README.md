@@ -84,6 +84,7 @@
 - [Jenkins](https://www.jenkins.io/) - Automation server
 - [CircleCI](https://circleci.com/) - CI/CD platform
 - [CML](https://cml.dev/) - Continuous Machine Learning
+- [Zipline](https://zipline.fast/) - Managed Linux runners for GitHub Actions
 
 ## Infrastructure & Deployment
 
